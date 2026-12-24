@@ -1,0 +1,5 @@
+#wall-float{width:min(650px,calc(100vw - 16px));z-index:23}
+#wall-float-content{padding:10px 14px;min-height:0;overflow:auto}
+#wall-float-content .wall-tiles{margin:12px 0}
+#wall-float-content svg[data-drawing="tile"]{cursor:crosshair;touch-action:none}
+@media print{#wall-float{display:none!important}}

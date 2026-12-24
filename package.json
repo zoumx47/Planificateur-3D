@@ -1,0 +1,10 @@
+{
+  "name": "atelier-plan",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "python3 build.py",
+    "dev": "node preview.mjs",
+    "test": "node --test tests/*.test.mjs"
+  }
+}

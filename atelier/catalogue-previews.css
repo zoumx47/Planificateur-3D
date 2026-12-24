@@ -1,0 +1,26 @@
+.product-preview,.finish-preview{position:relative;isolation:isolate}
+.product-preview>.preview-photo,.finish-preview>.preview-photo{position:absolute;inset:0;object-fit:contain;background:#f3f1ea}
+.product-preview>.preview-photo[src^="data:"]{background:transparent}
+.product-preview:has(>.preview-photo)>.icon,.product-preview:has(>.preview-photo)>svg{visibility:hidden}
+.finish-preview>.swatch{position:absolute;inset:0;height:100%;margin:0;border:0}
+.finish-preview:is(.tile,.mosaic){background:var(--sample)}
+.finish-preview:is(.tile,.mosaic)::after{content:'';position:absolute;inset:0;pointer-events:none;background:
+  linear-gradient(90deg,transparent calc(100% - 1px),#f7f3e5a0 0),
+  linear-gradient(0deg,transparent calc(100% - 1px),#f7f3e5a0 0);background-size:35px 35px}
+.finish-preview.mosaic::after{background-size:12px 12px}
+.finish-preview.has-texture::after{display:none}
+.finish-preview>.preview-photo{object-fit:cover}
+.wall-tile-sample .finish-preview{height:58px;max-width:145px;margin:6px 0}
+.market-offer-heading .finish-preview{width:7rem;max-width:40%;height:4.7rem;flex:none}
+.opening-preview{position:relative;isolation:isolate;background:#f2efe9}
+.opening-preview>i{position:absolute;inset:auto;border:3px solid #6b655a;border-bottom-width:5px;border-radius:2px;box-shadow:2px 3px 4px #55452d22}
+.opening-preview.door>i,.opening-preview.passage>i{width:30%;height:77%;background:var(--sample)}
+.opening-preview.door>i::after{content:'';position:absolute;right:4px;top:51%;width:7px;height:2px;background:#584e3f}
+.opening-preview.passage>i{background:transparent}
+.opening-preview.window>i{width:52%;height:58%;background:linear-gradient(90deg,transparent 48%,#78725e 49% 51%,transparent 52%),linear-gradient(148deg,#eef9fd,#c4dbe2)}
+.finish-preview.wood:not(.has-texture)::after{content:'';position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(3deg,transparent 0 12px,#51351d26 12px 13px,transparent 13px 15px)}
+.market-offer-heading .finish-preview>.swatch{width:100%;height:100%}
+
+.swatch.has-finish-image{background-repeat:repeat;background-position:center}
+.finish-preview.has-texture>.swatch{background-position:center}
+.floor-card .finish-preview{min-height:84px}
